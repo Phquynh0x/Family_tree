@@ -1,0 +1,19 @@
+{
+  "@@locale": "vi",
+  "appTitle": "Gia Phả",
+  "appSubtitle": "Quản lý thành viên gia đình",
+  "searchHint": "Tìm kiếm theo tên, nghề nghiệp, ghi chú...",
+  "allMembers": "Tất cả thành viên",
+  "addMember": "Thêm thành viên",
+  "editMember": "Sửa thành viên",
+  "save": "Lưu",
+  "cancel": "Hủy",
+  "filter": "Bộ lọc",
+  "sort": "Sắp xếp",
+  "peopleCount": "{count} người",
+  "@peopleCount": {
+    "placeholders": {
+      "count": {}
+    }
+  }
+}
